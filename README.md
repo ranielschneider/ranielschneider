@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F0F0F,100:7F52FF&text=Raniel%20Schneider&fontColor=FFFFFF&fontSize=44&fontAlignY=38&desc=Android%20Developer%20%C2%B7%20Kotlin%20%C2%B7%20Jetpack%20Compose%20%C2%B7%20KMP&descAlignY=58&descSize=16" alt="Raniel Schneider" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F0F0F,100:2F9E8F&text=Raniel%20Schneider&fontColor=FFFFFF&fontSize=44&fontAlignY=38&desc=Quality%20Assurance%20%C2%B7%20Software%20Testing%20%C2%B7%20API%20Testing&descAlignY=58&descSize=16" alt="Raniel Schneider" width="100%" />
 
 <a href="https://github.com/ranielschneider/ranielschneider">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=7F52FF&center=true&vCenter=true&width=560&lines=Building+native+Android+apps+with+Kotlin;Declarative+UI+with+Jetpack+Compose;Sharing+code+across+platforms+with+KMP;Clean+architecture.+Maintainable+code." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=2F9E8F&center=true&vCenter=true&width=560&lines=Quality+is+built+through+continuous+testing;Manual+testing+and+API+validation;Java+%C2%B7+JUnit+5+%C2%B7+REST+Assured;Learning%2C+testing+and+improving+every+day" alt="Typing animation" />
 </a>
 
 <br><br>
 
 <a href="https://linkedin.com/in/raniel-schneider"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ranielschneider@hotmail.com"><img src="https://img.shields.io/badge/Email-1A1A1A?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Based%20in-Porto%2C%20Portugal-1A1A1A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Porto, Portugal" />
-<img src="https://img.shields.io/badge/Open%20to-Android%20Roles-7F52FF?style=for-the-badge" alt="Open to work" />
+<img src="https://img.shields.io/badge/Based%20in-Portugal-1A1A1A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Portugal" />
+<img src="https://img.shields.io/badge/Focus-Quality%20Assurance-2F9E8F?style=for-the-badge" alt="Quality Assurance" />
 
 </div>
 
@@ -19,79 +19,62 @@
 
 ## 👋 About
 
-I'm an Android developer focused on building **fast, polished and maintainable** mobile apps. I work with **Kotlin** and **Jetpack Compose**, care about clean architecture, and enjoy turning rough ideas into products people actually use.
+I'm a QA professional in development, focused on software quality, test design and API validation. With a background in software development, I bring a technical perspective to understanding application behavior, identifying risks and investigating defects.
 
-- 📱 Native Android with Kotlin & Jetpack Compose
-- 🧱 MVVM and Clean Architecture, with testable, scalable code
-- 🌍 Building with **Kotlin Multiplatform (KMP)** to ship one codebase to Android and iOS
-- 🎯 Looking for a Junior Android Developer role where I can grow with a strong team
+- 🔎 Manual testing, test scenarios and test case design
+- 🔌 REST API testing with Postman, Swagger and REST Assured
+- ☕ Java, JUnit 5 and Maven for test automation practice
+- 🗃️ SQL fundamentals and data validation
+- 🧩 Familiar with Agile practices, Jira and defect reporting
+- 📚 Preparing for the ISTQB Foundation Level certification
 
 <br>
 
-## 🛠 Tech Stack
+## 🛠️ QA Toolkit
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Kotlin%20Multiplatform-0F0F0F?style=for-the-badge&logo=kotlin&logoColor=7F52FF" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/REST%20Assured-2F9E8F?style=for-the-badge" alt="REST Assured" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
 <br>
 
-| Area | What I use |
+| Area | Tools & Knowledge |
 | :-- | :-- |
-| **Languages** | Kotlin, Java |
-| **UI** | Jetpack Compose, Material 3 |
-| **Architecture** | MVVM, Clean Architecture, Repository pattern |
-| **Cross-platform** | Kotlin Multiplatform (KMP), Compose Multiplatform |
-| **Async** | Coroutines, Flow |
-| **Backend & Services** | Firebase, Google Maps |
-| **Practices** | Dependency Injection, shared KMP modules |
-| **Tooling** | Android Studio, Gradle, Git & GitHub |
+| **Testing** | Manual testing, functional testing, test cases, exploratory testing, regression testing |
+| **API Testing** | Postman, Swagger, REST Assured, HTTP methods, status codes, JSON |
+| **Automation** | Java, JUnit 5, REST Assured, Maven |
+| **Test Management** | Jira, bug reporting, test documentation |
+| **Data** | SQL fundamentals, database validation |
+| **Ways of Working** | Agile fundamentals, SDLC, STLC, ISTQB Foundation Level (preparation) |
+| **Development Background** | Kotlin, Android, Git, GitHub |
 
 <br>
 
-## 🚀 Featured Projects
+## 🚀 QA Projects
 
-### 🏋️ Ritimo Fit &nbsp;<img src="https://img.shields.io/badge/Coming%20soon-App%20Store%20%26%20Google%20Play-7F52FF?style=flat-square" alt="Coming soon" />
+### 🔌 API Testing & Automation
 
-A real-world **Kotlin Multiplatform** app that connects **personal trainers** with **clients** who want to improve their performance with professional follow-up on **training, nutrition and clinical guidance**, all in one place.
+Hands-on practice testing REST APIs, validating responses and automating scenarios with Java.
 
-| 🧑‍🏫 Trainer module | 🏃 Client module |
-| :-- | :-- |
-| Secure login and a remote dashboard | Sees the full plan in one place |
-| Prescribes workouts, nutrition and guidance | Follows the trainer's instructions |
-| Monitors each client's progress remotely | Tracks evolution over time |
-| | Checks off daily tasks: water intake, meals and more |
+**Tools:** Java · REST Assured · JUnit 5 · Maven · Postman · Swagger
 
-**Under the hood:** Kotlin Multiplatform · shared code for **Android and iOS** · MVVM · Dependency Injection · Firebase backend
-
-<img src="https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-
+[View LojaVirtualApi repository](https://github.com/ranielschneider/LojaVirtualApi)
 
 <br>
 
-### 🚗 TVDE Tracker
+## 💻 Development Background
 
-A **production-ready Android app** for ride-hailing (TVDE) drivers in Portugal, built entirely with **Kotlin** and **Jetpack Compose**. It helps drivers keep track of their activity and earnings, with **Google Maps integration** and a clean, modern interface designed for real daily use.
-
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
-<img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
-
-
-<!-- Add your repo links when ready:
-[![View repo](https://img.shields.io/badge/View%20Repository-7F52FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ranielschneider/TVDE-Tracker)
--->
+My experience studying and building applications with Kotlin and Android helps me understand application architecture, APIs, databases and the software development lifecycle. I use this technical foundation to investigate issues, think about edge cases and collaborate effectively with development teams.
 
 <br>
 
@@ -99,8 +82,8 @@ A **production-ready Android app** for ride-hailing (TVDE) drivers in Portugal, 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ranielschneider&show_icons=true&theme=transparent&title_color=7F52FF&icon_color=7F52FF&text_color=8B949E&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranielschneider&layout=compact&theme=transparent&title_color=7F52FF&text_color=8B949E&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ranielschneider&show_icons=true&theme=transparent&title_color=2F9E8F&icon_color=2F9E8F&text_color=8B949E&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranielschneider&layout=compact&theme=transparent&title_color=2F9E8F&text_color=8B949E&hide_border=true" alt="Top languages" />
 
 </div>
 
@@ -108,15 +91,15 @@ A **production-ready Android app** for ride-hailing (TVDE) drivers in Portugal, 
 
 ## 🎯 Currently
 
-- 🔭 Building **Ritimo Fit**, a Kotlin Multiplatform app launching soon on the stores
-- 🌱 Deepening my KMP and architecture skills
+- 🧪 Building practical QA projects focused on manual and API testing
+- ☕ Improving Java and REST Assured automation skills
+- 📚 Studying for the ISTQB Foundation Level certification
 - 🇬🇧 Improving my technical English
-- 💬 Open to opportunities, so let's talk
 
 <br>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:7F52FF,100:0F0F0F&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2F9E8F,100:0F0F0F&section=footer" width="100%" alt="" />
 
 </div>
