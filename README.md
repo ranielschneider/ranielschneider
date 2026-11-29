@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F0F0F,100:2F9E8F&text=Raniel%20Schneider&fontColor=FFFFFF&fontSize=44&fontAlignY=38&desc=Quality%20Assurance%20%C2%B7%20Software%20Testing%20%C2%B7%20API%20Testing&descAlignY=58&descSize=16" alt="Raniel Schneider" width="100%" />
 
 <a href="https://github.com/ranielschneider/ranielschneider">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=2F9E8F&center=true&vCenter=true&width=560&lines=Quality+is+built+through+continuous+testing;Manual+testing+and+API+validation;Java+%C2%B7+JUnit+5+%C2%B7+REST+Assured;Learning%2C+testing+and+improving+every+day" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=2F9E8F&center=true&vCenter=true&width=560&lines=Quality+is+built+through+continuous+testing;Manual+testing+and+API+validation;Java+%C2%B7+JUnit+6+%C2%B7+REST+Assured;Learning%2C+testing+and+improving+every+day" alt="Typing animation" />
 </a>
 
 <br><br>
@@ -23,7 +23,7 @@ I'm a QA professional in development, focused on software quality, test design a
 
 - 🔎 Manual testing, test scenarios and test case design
 - 🔌 REST API testing with Postman, Swagger and REST Assured
-- ☕ Java, JUnit 5 and Maven for test automation practice
+- ☕ Java, JUnit and Maven for test automation practice
 - 🗃️ SQL fundamentals and data validation
 - 🧩 Familiar with Agile practices, Jira and defect reporting
 - 📚 Preparing for the ISTQB Foundation Level certification
@@ -35,7 +35,7 @@ I'm a QA professional in development, focused on software quality, test design a
 <div align="center">
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/JUnit%206-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 6" />
 <img src="https://img.shields.io/badge/REST%20Assured-2F9E8F?style=for-the-badge" alt="REST Assured" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
@@ -52,7 +52,7 @@ I'm a QA professional in development, focused on software quality, test design a
 | :-- | :-- |
 | **Testing** | Manual testing, functional testing, test cases, exploratory testing, regression testing |
 | **API Testing** | Postman, Swagger, REST Assured, HTTP methods, status codes, JSON |
-| **Automation** | Java, JUnit 5, REST Assured, Maven |
+| **Automation** | Java, JUnit 6, REST Assured, Maven |
 | **Test Management** | Jira, bug reporting, test documentation |
 | **Data** | SQL fundamentals, database validation |
 | **Ways of Working** | Agile fundamentals, SDLC, STLC, ISTQB Foundation Level (preparation) |
@@ -62,11 +62,17 @@ I'm a QA professional in development, focused on software quality, test design a
 
 ## 🚀 QA Projects
 
-### 🔌 API Testing & Automation
+### 🔌 E-Commerce API Automation
 
-Hands-on practice testing REST APIs, validating responses and automating scenarios with Java.
+Java-based API automation framework with automated product endpoint tests, response validation and reusable test configuration.
 
-**Tools:** Java · REST Assured · JUnit 5 · Maven · Postman · Swagger
+**Tools:** Java 21 · REST Assured · JUnit 6 · Maven
+
+[View E-Commerce API Automation repository](https://github.com/ranielschneider/ecommerce-api-automation)
+
+### 🔎 Loja Virtual API
+
+API testing practice focused on validating REST endpoints and checking expected responses.
 
 [View LojaVirtualApi repository](https://github.com/ranielschneider/LojaVirtualApi)
 
@@ -83,7 +89,7 @@ My experience studying and building applications with Kotlin and Android helps m
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=ranielschneider&show_icons=true&theme=transparent&title_color=2F9E8F&icon_color=2F9E8F&text_color=8B949E&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranielschneider&layout=compact&theme=transparent&title_color=2F9E8F&text_color=8B949E&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranielschneider&layout=compact&langs_count=8&theme=transparent&title_color=2F9E8F&text_color=8B949E&hide_border=true" alt="Top languages" />
 
 </div>
 
