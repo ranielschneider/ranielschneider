@@ -84,17 +84,6 @@ My experience studying and building applications with Kotlin and Android helps m
 
 <br>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ranielschneider&show_icons=true&theme=transparent&title_color=2F9E8F&icon_color=2F9E8F&text_color=8B949E&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranielschneider&layout=compact&langs_count=8&theme=transparent&title_color=2F9E8F&text_color=8B949E&hide_border=true" alt="Top languages" />
-
-</div>
-
-<br>
-
 ## 🎯 Currently
 
 - 🧪 Building practical QA projects focused on manual and API testing
